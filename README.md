@@ -60,7 +60,7 @@ npm run dev
 
 ## Personalização das perguntas
 
-As perguntas iniciais estão em `src/App.jsx`, na constante `DEFAULT_QUESTIONS`. Cada pergunta usa:
+As 20 perguntas iniciais estão em `src/App.jsx`, na constante `DEFAULT_QUESTIONS`. Cada pergunta usa:
 - `q`: enunciado;
 - `options`: quatro alternativas;
 - `correct`: índice da alternativa correta (começa em 0);
