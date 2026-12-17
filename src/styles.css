@@ -98,3 +98,45 @@ body:has(.quiz-shell){background:radial-gradient(ellipse at 80% 12%,rgba(255,150
   .quiz-question-heading h1{font-size:25px}
   .senac-logo-corner{width:82px;height:48px;flex-basis:82px;margin-top:0}
 }
+
+
+/* Ajustes finais de identidade: logo em selo circular e controles arredondados. */
+.senac-logo-intro{
+  width:176px;
+  height:176px;
+  padding:22px;
+  border-radius:50%;
+  background:#fff;
+  object-fit:contain;
+  object-position:center;
+  margin:0 0 30px;
+  box-shadow:0 12px 36px rgba(0,0,0,.12);
+}
+.senac-logo-corner{
+  width:82px;
+  height:82px;
+  flex:0 0 82px;
+  padding:10px;
+  margin-top:-8px;
+  border-radius:50%;
+  background:#fff;
+  object-fit:contain;
+  object-position:center;
+}
+.quiz-primary{
+  border-radius:18px;
+  padding-left:26px;
+  padding-right:26px;
+}
+.quiz-option{
+  border-radius:16px;
+}
+.quiz-option>b{
+  border-radius:50%;
+}
+@media(max-width:700px){
+  .senac-logo-intro{width:148px;height:148px;padding:18px;margin-bottom:24px}
+  .senac-logo-corner{width:66px;height:66px;flex-basis:66px;padding:8px;margin-top:0}
+  .quiz-primary{border-radius:16px}
+  .quiz-option{border-radius:14px}
+}
