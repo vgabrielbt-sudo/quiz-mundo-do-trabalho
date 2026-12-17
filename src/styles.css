@@ -10,7 +10,7 @@
 
 
 /* Modo quiz independente: sem salas, equipes conectadas ou banco de dados. */
-.quiz-shell{max-width:1440px;min-height:100vh;margin:0 auto;padding:0 5.2vw 24px;color:var(--white)}
+.quiz-shell{max-width:1440px;min-height:100vh;margin:0 auto;padding:0 5.2vw 24px;color:var(--white);background:transparent}
 .quiz-topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
 .quiz-brand{display:flex;align-items:center;gap:11px;color:var(--white);text-decoration:none;font:700 12px 'DM Mono',monospace;letter-spacing:.08em}
 .quiz-brand b{color:var(--lime)}
@@ -51,7 +51,8 @@
 
 
 /* Acabamento visual para apresentação em tela grande. */
-body:has(.quiz-shell){background:radial-gradient(ellipse at 78% 18%,rgba(200,241,105,.075),transparent 28%),radial-gradient(ellipse at 12% 78%,rgba(82,111,163,.13),transparent 34%),#0b1726}
+html:has(.quiz-shell),body:has(.quiz-shell){background:#0b3159}
+body:has(.quiz-shell){background:radial-gradient(ellipse at 80% 12%,rgba(255,150,63,.16),transparent 30%),radial-gradient(ellipse at 8% 85%,rgba(56,132,205,.24),transparent 38%),linear-gradient(135deg,#104477 0%,#0b3159 58%,#082747 100%)}
 .quiz-shell{position:relative;isolation:isolate}
 .quiz-shell:before{content:"";position:fixed;z-index:-1;pointer-events:none;width:420px;height:420px;right:-210px;bottom:-220px;border:1px solid rgba(200,241,105,.09);border-radius:50%;box-shadow:0 0 0 42px rgba(200,241,105,.018),0 0 0 84px rgba(200,241,105,.012)}
 .quiz-brand{transition:opacity .18s}
