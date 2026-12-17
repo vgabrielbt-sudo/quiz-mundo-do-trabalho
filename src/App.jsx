@@ -61,9 +61,7 @@ export default function App() {
       {!started && !finished && (
         <section className="quiz-intro">
           <img className="senac-logo senac-logo-intro" src="/senac-logo.svg" alt="Senac" />
-          <span className="quiz-eyebrow">CONHECIMENTO EM JOGO</span>
           <h1>O mundo do trabalho<br /><em>na prática.</em></h1>
-          <p>20 perguntas sobre carreira, comportamento, direitos e desafios do ambiente profissional.</p>
           <button className="quiz-primary" onClick={() => setStarted(true)}>COMEÇAR QUIZ <span>→</span></button>
           <div className="quiz-intro-foot"><span>20 PERGUNTAS</span><span>ALTERNATIVAS A–D</span><span>RESPOSTAS COM EXPLICAÇÃO</span></div>
         </section>
