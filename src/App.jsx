@@ -60,6 +60,7 @@ export default function App() {
 
       {!started && !finished && (
         <section className="quiz-intro">
+          <img className="senac-logo senac-logo-intro" src="/senac-logo.svg" alt="Senac" />
           <span className="quiz-eyebrow">CONHECIMENTO EM JOGO</span>
           <h1>O mundo do trabalho<br /><em>na prática.</em></h1>
           <p>20 perguntas sobre carreira, comportamento, direitos e desafios do ambiente profissional.</p>
@@ -76,7 +77,10 @@ export default function App() {
           </div>
           <div className="quiz-progress-track"><span style={{ width: ((index + 1) / QUESTIONS.length) * 100 + '%' }} /></div>
           <article className="quiz-question-card">
-            <h1>{question.q}</h1>
+            <div className="quiz-question-heading">
+              <h1>{question.q}</h1>
+              <img className="senac-logo senac-logo-corner" src="/senac-logo.svg" alt="Senac" />
+            </div>
             <div className="quiz-options">
               {question.options.map((option, optionIndex) => {
                 const isCorrect = optionIndex === question.correct
