@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" role="img" aria-label="Senac">
+  <path d="M132 34 Q166 3 214 32 Q180 18 151 41 Z" fill="#064b93"/>
+  <path d="M103 61 Q166 29 230 59 Q177 45 108 103 Q111 80 103 61 Z" fill="#ff9d00"/>
+  <path d="M103 61 Q119 54 140 50 Q119 73 108 103 Z" fill="#ffc46a"/>
+  <text x="180" y="151" text-anchor="middle" fill="#064b93" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="900" letter-spacing="-8">Senac</text>
+</svg>
